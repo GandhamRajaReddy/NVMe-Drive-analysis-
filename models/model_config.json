@@ -1,0 +1,32 @@
+{
+    "features": [
+        "Temperature",
+        "Percent_Life_Used",
+        "Power_On_Hours",
+        "Media_Errors",
+        "CRC_Errors",
+        "Unsafe_Shutdown_Count",
+        "write_intensity",
+        "read_intensity",
+        "error_density",
+        "total_error_rate",
+        "thermal_flag"
+    ],
+    "threshold": 0.8157894736842105,
+    "f1_score": 0.46511627906976744,
+    "feature_importance": {
+        "total_error_rate": 0.21041226387023926,
+        "error_density": 0.19925865530967712,
+        "read_intensity": 0.15941645205020905,
+        "write_intensity": 0.14116771519184113,
+        "Media_Errors": 0.11379803717136383,
+        "Percent_Life_Used": 0.09850960224866867,
+        "Power_On_Hours": 0.05156080052256584,
+        "Unsafe_Shutdown_Count": 0.013925405219197273,
+        "Temperature": 0.011951064690947533,
+        "CRC_Errors": 0.0,
+        "thermal_flag": 0.0
+    },
+    "dataset_hash": "98f713a585b158872dc1aac061e6644b046efe3efbee2ffe0d40bd1994596f58",
+    "random_seed": 42
+}

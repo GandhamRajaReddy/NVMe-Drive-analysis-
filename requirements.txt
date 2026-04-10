@@ -1,0 +1,11 @@
+xgboost>=2.0.0
+fastapi
+uvicorn
+pandas
+scikit-learn
+imbalanced-learn
+streamlit
+plotly
+shap
+requests
+pydantic
